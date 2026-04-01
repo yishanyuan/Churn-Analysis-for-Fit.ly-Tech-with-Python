@@ -72,49 +72,49 @@ From the graphs below, we can see the baselines of the churn rates by group. Tak
 1. `da_fitly_account_info.csv`
 
    * **Number of Accounts by State**: From the bar chart, we can see the distribution of the number of accounts in different states. Most accounts are in Virginia, Florida, and Vermont, and the least accounts are in New Hampshire and Maine.
-   * ![alt text](image.png)
+   * ![alt text](Images/image.png)
    * **Number of Accounts by Plan**: From the bar chart, we can see the distribution of the number of accounts in different plans. Most people subscribe the basic plan, and the least people subscribe Pro plan. 
-   * ![alt text](image-1.png)
+   * ![alt text](Images/image-1.png)
    * **Plan List Price Distribution**: From the histogram, we can see the distribution of the plan list prices. The lower the plan list price is, the more people there are paying that price.
-   * ![alt text](image-2.png)
+   * ![alt text](Images/image-2.png)
    * **Number of Churns**: From the bar chart, we can see the number of churns. Most people do not churn.
-   * ![alt text](image-3.png)
+   * ![alt text](Images/image-3.png)
 
 2. `da_fitly_customer_support.csv`
 
    * **Number of Supports by Channel**: From the bar chart, we can see the distribution of the number of tickets received from different channels. Except for unknown channel, all the channels received almost the same amounts of tickets.
-   * ![alt text](image-4.png)
+   * ![alt text](Images/image-4.png)
    * **Number of Supports by Topic**: From the bar chart, we can see the distribution of the number of tickets regarding about different topics. There are almost the same amounts of tickets for each topic.
-   * ![alt text](image-5.png)
+   * ![alt text](Images/image-5.png)
    * **Distribution of Resolution Time Hours**: From the histogram, we can see the distribution of the resolution time. Most tickets were closed within 12 hours.
-   * ![alt text](image-6.png)
+   * ![alt text](Images/image-6.png)
 
 
 3. `da_user_activity.csv`
 
    * **Number of Event Types**: From the bar chart, we can see the distribution of the number of times that people engage in various activities.
-   *![alt text](image-7.png)
+   *![alt text](Images/image-7.png)
 
 
 ## Data Visualization for two variables
 
 * **Distribution of Plan List Price by Plan**: From the box plot, we can see the distribution of plan list price for different plans. As expected, the more advanced the plan is, the higher the plan list price is.
-* ![alt text](image-8.png)
+* ![alt text](Images/image-8.png)
 * **Distribution of Resolution Time by Churn Status**: From the box plot, we can see the distribution of resulution time for different churn status. The variable "Average resolution time" means the average resolution time for each user. If the average resolution time for a person equals to zero, then that person has not requested any support. If a person has requested multiple supports, we sum the resolution times of all requests to calculate the average for that person. As expected, the average resolution time for the churn is higher than for the non-churn. Therefore, it is important for the company to reduce the resolving time perhaps by increasing the operational efficiency.
-* ![alt text](image-9.png)
+* ![alt text](Images/image-9.png)
 
 ## Data Visualization for churn rates
 
 * **Churn Rate by State**: From the bar chart, we can see the distribution of churn rates in different states. The churn rates are the highest in New Jersey and Louisiana. I suggest increasing marketing campaigns and advertising for the users in the two states.
-* ![alt text](image-10.png)
+* ![alt text](Images/image-10.png)
 * **Churn Rate by Plan**: From the bar chart, we can see the distribution of the churn rates in different plans. The churn rate is the highest for free plan. For users with free plan, I suggest to offer incentives, such as coupons, for them, or encourage them to upgrade their plan. 
-* ![alt text](image-11.png)
+* ![alt text](Images/image-11.png)
 * **Churn Rate by Plan List Price**: From the scatter plot, surprisingly, we can see that there is no clear relationship between plan list price and churn rate.
-* ![alt text](image-12.png)
+* ![alt text](Images/image-12.png)
 * **Churn Rate by Topics**: From the bar chart, we can see the distribution of the churn rates in different topics. The churn rate is the highest for billing. That is, the churn rate for the users who encountered billing issues and requested the supports is the highest. It's recommmended that the company focuses more on addressing the billing issues and maybe streamlining the billing process.
-* ![alt text](image-13.png)
+* ![alt text](Images/image-13.png)
 * **Churn Rate by Number of Logins**: From the bar chart, we can see the distribution of the churn rate and the number of logins. As expected, the churn rate is the highest for no login count, and with more login counts, the churn rates are lower. It's suggested that encourage the users to log in more frequently, maybe by introducing a daily check-in incentive.
-* ![alt text](image-14.png)
+* ![alt text](Images/image-14.png)
 
 ## Final summary 
 
@@ -131,8 +131,8 @@ From the graphs below, we can see the baselines of the churn rates by group. Tak
 * **Benchmark Baseline**:
 Based on the key findings, we can evaluate the churn rates for targeted states, targeted plan, and targeted topic in the future. By comparing the future values with baselines, we can tell whether the churn rates successfully decrease. Here are the baselines:
   1. Churn rate by state
-  * ![alt text](image-15.png)
+  * ![alt text](Images/image-15.png)
   2. Churn rate by plan
-  * ![alt text](image-16.png)
+  * ![alt text](Images/image-16.png)
   3. Churn rate by topic
-  * ![alt text](image-17.png)
+  * ![alt text](Images/image-17.png)
